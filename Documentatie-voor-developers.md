@@ -53,6 +53,11 @@ Belangrijkste Aanpassingen/ toevoegingen per microservice:
 - Activiteiten verwijderen
 - Activiteiten koppelen aan groepen: daarvoor is de tabel “members”. In deze tabel wordt de activiteit gelinkt aan een groep met bepaalde ID.
 
+## Release 1.0.1 Handicaps Dropdown
+in deze release is een dropdown in profile om de handicap te selecteren.
+Er is een functie toegevoegd die de gegevens van de handicaps tabel ophaalt.
+Van deze gegevens wordt de naam van de handicap toegevoegd aan de dropdown.
+
 ## Overview exist of all released user stories (and in which release)
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -887,7 +892,7 @@ Als begeleider wil ik kunnen zien welke groepen er bij   welke activiteit horen 
 Als begeleider wil ik mensen kunnen verwijderen uit een   groep zodat mensen die niet meer in de groep zitten, geen meldingen meer   krijgen over activiteiten | https://github.com/positive-healt-UVC/backend/issues/60 | Ali-A-Hamdan | ✅ Done | 🏕 Medium | 🐂 Medium | Jan 17, 2024 | 1.0.0
 Als begeleider wil ik graag groepen kunnen koppelen aan   activiteiten zodat de mensen in de groepen weten welke activiteiten ze hebben | https://github.com/positive-healt-UVC/backend/issues/61 | Ali-A-Hamdan, erjbroek | ✅ Done | 🏕 Medium | 🐂 Medium | Jan 17, 2024 | 1.0.0
 Als begeleider wil ik de gekoppelde groep kunnen zien in   de agenda zodat ik weet met welke mensen ik de activiteit ga doen | https://github.com/positive-healt-UVC/backend/issues/62 | Ali-A-Hamdan | ✅ Done |   |   | Jan 17, 2024 | 1.0.0
-Als gebruiker wil ik aan kunnen geven wat mijn handicaps   zijn zodat hier rekening mee gehouden kan worden bij de activiteiten | https://github.com/positive-healt-UVC/backend/issues/63 | Ali-A-Hamdan | ✅ Done |   |   | Jan 17, 2024 | 1.0.0
+Als gebruiker wil ik aan kunnen geven wat mijn handicaps   zijn zodat hier rekening mee gehouden kan worden bij de activiteiten | https://github.com/positive-healt-UVC/backend/issues/63 | Ali-A-Hamdan | ✅ Done |   |   | Jan 17, 2024 | 1.1.0
 Als begeleider wil ik graag de beperkingen van de   gebruiker kunnen opvragen zodat ik weet dat de gebruikers wel en niet kunnen | https://github.com/positive-healt-UVC/backend/issues/67 | Ali-A-Hamdan | ✅ Done |   |   | Jan 17, 2024 | 1.0.0
 Als begeleider wil ik graag kunnen zien wanneer een foto   klaar is met inladen zodat ik weet hoe lang de foto nog nodig heeft om te   laden | https://github.com/positive-healt-UVC/frontend/issues/100 |   | ✅ Done |   |   | Jan 17, 2024 | 1.0.0
 Als gebruiker wil ik graag mijn profiel kunnen aanpassen   zodat ik de gegevens goed kan zetten in het geval dat deze niet kloppen | https://github.com/positive-healt-UVC/frontend/issues/105 | djairo27 | ✅ Done |   |   | Jan 17, 2024 | 1.0.0
