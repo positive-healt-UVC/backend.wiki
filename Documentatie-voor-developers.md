@@ -929,7 +929,7 @@ Als gebruiker wil ik graag kunnen uitloggen zodat andere   niet op mijn account 
 
 </html>
 
-Behaalde Learning outcomes van Learning outcome 4: 
+Behaalde leerdoelen (van Learning outcome 4): 
 - 1.2 every release is based on well formatted user stories
 - 2.2 an overview exist of all released user stories (and in which release)
 - 2.7 project documentation is updated for every release (to support onboarding a new developer/tester)
