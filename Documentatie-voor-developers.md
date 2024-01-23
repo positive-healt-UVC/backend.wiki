@@ -928,3 +928,8 @@ Als gebruiker wil ik graag kunnen uitloggen zodat andere   niet op mijn account 
 </body>
 
 </html>
+
+Learning outcome 4: 
+- 1.2 every release is based on well formatted user stories
+- 2.2 an overview exist of all released user stories (and in which release)
+- 2.7 project documentation is updated for every release (to support onboarding a new developer/tester)
