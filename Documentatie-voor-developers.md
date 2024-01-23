@@ -53,10 +53,14 @@ Belangrijkste Aanpassingen/ toevoegingen per microservice:
 - Activiteiten verwijderen
 - Activiteiten koppelen aan groepen: daarvoor is de tabel “members”. In deze tabel wordt de activiteit gelinkt aan een groep met bepaalde ID.
 
-## Release 1.0.1 Handicaps Dropdown
+## Release 1.1.0 Handicaps Dropdown
 in deze release is een dropdown in profile om de handicap te selecteren.
 Er is een functie toegevoegd die de gegevens van de handicaps tabel ophaalt.
 Van deze gegevens wordt de naam van de handicap toegevoegd aan de dropdown.
+Bij deze release is de front-end het bestand profile.svelte aangepast.
+
+## Release 1.1.1 Hotfix Refreshing
+In deze hot-fix release is een line "Refresh Server" in het bestand github/workflows/docker-image.yml toegevoegd zodat de server refresht.
 
 ## Overview exist of all released user stories (and in which release)
 <html xmlns:v="urn:schemas-microsoft-com:vml"
