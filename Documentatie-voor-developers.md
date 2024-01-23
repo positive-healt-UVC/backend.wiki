@@ -53,7 +53,7 @@ Belangrijkste Aanpassingen/ toevoegingen per microservice:
 - Activiteiten verwijderen
 - Activiteiten koppelen aan groepen: daarvoor is de tabel “members”. In deze tabel wordt de activiteit gelinkt aan een groep met bepaalde ID.
 
-Overview exist of all released user stories (and in which release)
+## Overview exist of all released user stories (and in which release)
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
