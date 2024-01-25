@@ -12,7 +12,7 @@ Er wordt gebruik gemaakt van sqlite voor de databases.
 - De gateway microservice is toegevoegd om de verbinding te maken tussen de microservices en de frontend. De gateway maakt gebruik van axios.
 Daarnaast zijn unit-tests toegevoegd om de routes te testen.  De tests staan in gateway/tests/test.js
 D e tabel events bevat: Activiteit title, starttijd, eindtijd en locatie.
-Belangrijkste Functies: 
+### Belangrijkste Functies: 
 - Activiteiten toevoegen en aanpassen
 - De activiteiten latenzien in agenda
 
